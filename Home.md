@@ -1,5 +1,8 @@
 Welcome to the RPi-InfoScreen-Kivy wiki!
 
-I created the German layout file and below is a print screen on how it looks.
+For the **WordClock** 
+
+Here is how the German layout file looks on the Official 7" Display.
 
 ![](https://github.com/retrorich75/commonfiles/blob/master/Word_Clock_German.png)
+
